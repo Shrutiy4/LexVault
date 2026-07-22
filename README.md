@@ -132,3 +132,20 @@ Backend → Render/Railway. Frontend → Vercel/Netlify. Database → MongoDB At
 4. TOTP-based 2FA
 5. OCR + AI document summarization
 6. Automated test suite (no test runner currently configured)
+
+## 📸 Screenshots
+
+### Login Page
+![Login Page](assets/screenshots/Screenshot%202026-07-20%20082147.png)
+
+### Dashboard
+![Dashboard](assets/screenshots/Screenshot%202026-07-20%20082205.png)
+
+### Documents
+![Documents](assets/screenshots/Screenshot%202026-07-20%20082215.png)
+
+### Upload Document
+![Upload](assets/screenshots/Screenshot%202026-07-20%20082224.png)
+
+### Emergency Access
+![Emergency Access](assets/screenshots/Screenshot%202026-07-20%20082237.png)
