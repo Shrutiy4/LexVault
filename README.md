@@ -149,3 +149,6 @@ Backend → Render/Railway. Frontend → Vercel/Netlify. Database → MongoDB At
 
 ### Emergency Access
 ![Emergency Access](assets/screenshots/Screenshot%202026-07-20%20082237.png)
+
+### 🛡️ Security Features
+![Security](assets/screenshots/Screenshot%202026-07-20%20082237.png)
